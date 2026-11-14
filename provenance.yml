@@ -5,8 +5,20 @@ artifacts:
   agentic-access/amazon-resilience-hub-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/amazon-resilience-hub-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   authentication/amazon-resilience-hub-authentication.yml:
     method: derived
+    evidence: declared in the artifact
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
+  cli/amazon-resilience-hub-cli.yml:
+    method: searched
     evidence: declared in the artifact
   collections/amazon-resilience-hub-applications-api.opencollection.json:
     method: derived
@@ -50,22 +62,169 @@ artifacts:
   collections/amazon-resilience-hub.postman_collection.json:
     method: derived
     evidence: openapi/amazon-resilience-hub
+  compliance/amazon-resilience-hub-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
+  conformance/amazon-resilience-hub-conformance.yml:
+    method: derived
+    evidence: declared in the artifact
+  conventions/amazon-resilience-hub-conventions.yml:
+    method: derived
+    evidence: declared in the artifact
+  data-model/amazon-resilience-hub-data-model.yml:
+    method: derived
+    evidence: declared in the artifact
+  errors/amazon-resilience-hub-problem-types.yml:
+    method: derived
+    evidence: declared in the artifact
   finops/amazon-resilience-hub-finops.yml:
     method: generated
     evidence: declared in the artifact
   front-door-ai/2026-09-17.yml:
     method: unknown
     evidence: no authorship recorded
+  hosts/amazon-resilience-hub-hosts.yml:
+    method: derived
+    evidence: declared in the artifact
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
   integrations/amazon-resilience-hub-integration-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  json-ld/amazon-resilience-hub-context.jsonld:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-add-draft-app-version-resource-mappings-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-add-draft-app-version-resource-mappings-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-create-app-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-create-app-version-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-create-recommendation-template-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-create-resiliency-policy-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-delete-app-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-describe-app-assessment-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-describe-app-assessment-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-describe-resiliency-policy-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-get-dependency-insights-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-import-resources-to-draft-app-version-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-import-resources-to-draft-app-version-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-list-alarm-recommendations-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-list-alarm-recommendations-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-list-app-assessments-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-list-app-assessments-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-list-app-versions-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-list-apps-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-list-resiliency-policies-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-list-resiliency-policies-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-list-sop-recommendations-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-list-sop-recommendations-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-list-suggested-resiliency-policies-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-list-suggested-resiliency-policies-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-list-tags-for-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-list-tags-for-resource-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-list-test-recommendations-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-list-test-recommendations-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-publish-app-version-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-publish-app-version-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-remove-draft-app-version-resource-mappings-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-resiliencehub-tag-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-resiliencehub-untag-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-resolve-app-version-resources-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-resolve-app-version-resources-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-start-app-assessment-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-start-app-assessment-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-tag-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-untag-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-update-app-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-resilience-hub-update-app-version-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -134,6 +293,21 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  lifecycle/amazon-resilience-hub-lifecycle.yml:
+    method: searched
+    evidence: declared in the artifact
+  llms/amazon-resilience-hub-llms-provenance.yml:
+    method: unknown
+    evidence: no authorship recorded
+  llms/amazon-resilience-hub-llms.txt:
+    method: unknown
+    evidence: no authorship recorded
+  mcp/amazon-resilience-hub-mcp.yml:
+    method: derived
+    evidence: declared in the artifact
   openapi/amazon-resilience-hub-applications-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
@@ -155,11 +329,17 @@ artifacts:
   openapi/amazon-resilience-hub-tags-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  packages/amazon-resilience-hub-packages.yml:
+    method: searched
+    evidence: declared in the artifact
   patterns/amazon-resilience-hub-patterns.yml:
     method: derived
     evidence: declared in the artifact
   plans/amazon-resilience-hub-plans-pricing.yml:
-    method: generated
+    method: searched
+    evidence: declared in the artifact
+  privacy/amazon-resilience-hub-privacy-policy.yml:
+    method: harvested
     evidence: declared in the artifact
   rate-limits/amazon-resilience-hub-rate-limits.yml:
     method: generated
@@ -180,5 +360,28 @@ artifacts:
     method: generated
     evidence: declared in the artifact
   smithy/resiliencehub-2020-04-30.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/resiliencehub/service/2020-04-30/resiliencehub-2020-04-30.json
+      (sha256 69dd940427af, fetched 2026-11-11T21:14:35+00:00)
+  smithy/resiliencehubv2-2026-02-17.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/resiliencehubv2/service/2026-02-17/resiliencehubv2-2026-02-17.json
+      (sha256 c59de681670d, fetched 2026-11-11T21:14:36+00:00)
+  terms/amazon-resilience-hub-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
+  vendors/amazon-resilience-hub-vendors.yml:
+    method: unknown
+    evidence: no authorship recorded
+  vocabulary/amazon-resilience-hub-vocabulary.yml:
+    method: derived
+    evidence: declared in the artifact
+  well-known/amazon-resilience-hub-midway-auth-openid-configuration.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-resilience-hub-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-resilience-hub-well-known.yml:
     method: unknown
     evidence: no authorship recorded
